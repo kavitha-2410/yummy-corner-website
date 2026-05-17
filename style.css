@@ -1,0 +1,358 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+.hero{
+   background:url(images/home.jpeg);
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   width: 100%;
+   
+}
+body{
+    background:#dcefdc;
+    overflow-x:hidden;
+}
+
+/* ================= NAVBAR ================= */
+
+.navigation-wrap{
+    background:#fff;
+    padding:15px 0;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.navbar-brand img{
+    width:160px;
+}
+
+.navbar-nav{
+    gap:10px;
+}
+
+.navbar-nav .nav-link{
+    color:#198754;
+    font-weight:500;
+    transition:0.3s;
+}
+
+.navbar-nav .nav-link:hover{
+    color:#145c32;
+}
+
+/* ================= HERO SECTION ================= */
+
+.hero{
+    background:url(home.jpeg);
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    padding:80px 0;
+}
+
+.order-btn{
+    background:#198754;
+    color:#fff;
+    border:none;
+    padding:12px 30px;
+    border-radius:30px;
+    margin-top:20px;
+    transition:0.3s;
+}
+
+.order-btn:hover{
+    background:#145c32;
+}
+
+.hero-img{
+    width:100%;
+    max-width:650px;
+}
+
+/* ================= MENU SECTION ================= */
+
+.menu-section{
+    padding:80px 0;
+    text-align:center;
+}
+
+.green{
+    color:#145c32;
+    font-weight:700;
+}
+
+.menu-box{
+    text-align:center;
+    transition:0.3s;
+}
+.menu-section .row{
+    justify-content:center;
+    gap:30px;
+}
+.menu-box:hover{
+    transform:translateY(-8px);
+}
+
+.menu-box img{
+    width:150px;
+    height:150px;
+    object-fit:cover;
+    border-radius:50%;
+    display:block;
+    margin:auto;
+}
+
+.menu-box h6{
+    margin-top:15px;
+    color:#145c32;
+    font-weight:600;
+}
+
+/* ================= ABOUT SECTION ================= */
+.about{
+    padding:80px 0;
+}
+
+.about-img{
+    width:100%;
+    border-radius:20px;
+}
+
+.about-content{
+    padding-left:40px;
+}
+
+.about-content h2{
+    color:#145c32;
+    font-size:50px;
+    font-weight:700;
+    line-height:1.4;
+    margin-bottom:20px;
+}
+
+.about-content p{
+    font-size:20px;
+    line-height:1.8;
+    color:#444;
+    margin-bottom:25px;
+}
+
+.learn-btn{
+    background:#198754;
+    color:#fff;
+    border:none;
+    padding:12px 30px;
+    border-radius:30px;
+}
+
+@media(max-width:991px){
+
+    .about{
+        text-align:center;
+    }
+
+    .about-content{
+        padding-left:0;
+        margin-top:30px;
+    }
+
+    .about-content h2{
+        font-size:35px;
+    }
+}
+
+.learn-btn{
+    background:#198754;
+    color:#fff;
+    border:none;
+    padding:12px 28px;
+    border-radius:30px;
+    transition:0.3s;
+}
+
+.learn-btn:hover{
+    background:#145c32;
+}
+
+/* ================= EXPLORE MENU ================= */
+
+.explore{
+    padding:80px 0;
+}
+
+.food-card{
+    border:none;
+    border-radius:20px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+    height:100%;
+}
+
+.food-card:hover{
+    transform:translateY(-8px);
+}
+
+.food-card img{
+    width:100%;
+    height:250px;
+    object-fit:cover;
+}
+
+.food-card .card-body{
+    padding:20px;
+}
+
+.food-card h5{
+    color:#145c32;
+    font-weight:600;
+}
+
+.food-card p{
+    color:#555;
+}
+
+/* ================= TESTIMONIAL ================= */
+
+.testimonial{
+    padding:80px 0;
+    text-align:center;
+}
+
+.testimonial h2{
+    color:#145c32;
+    font-weight:700;
+}
+
+.testimonial-box{
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    max-width:600px;
+    margin:auto;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.testimonial-box img{
+    width:100px;
+    height:100px;
+    border-radius:50%;
+    object-fit:cover;
+    margin-bottom:20px;
+}
+
+.testimonial-box p{
+    color:#444;
+    font-size:18px;
+}
+
+/* ================= FOOTER ================= */
+
+footer{
+    background:#145c32;
+    padding:50px 0;
+    text-align:center;
+}
+
+.social-icons i{
+    color:#fff;
+    font-size:22px;
+    margin:0 12px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.social-icons i:hover{
+    color:#dcefdc;
+}
+
+.subscribe-box{
+    margin-top:25px;
+}
+
+.subscribe-box input{
+    padding:12px 15px;
+    width:250px;
+    border:none;
+    border-radius:30px;
+    outline:none;
+}
+
+.subscribe-box button{
+    padding:12px 25px;
+    border:none;
+    border-radius:30px;
+    background:#fff;
+    color:#145c32;
+    font-weight:600;
+    margin-left:10px;
+    transition:0.3s;
+}
+
+.subscribe-box button:hover{
+    background:#dcefdc;
+}
+
+/* ================= RESPONSIVE ================= */
+
+@media(max-width:991px){
+
+    .hero{
+        text-align:center;
+    }
+
+    .hero h1{
+        font-size:40px;
+    }
+
+    .hero-img{
+        margin-top:40px;
+    }
+
+    .about{
+        text-align:center;
+    }
+
+    .about img{
+        margin-bottom:30px;
+    }
+
+    .about h2{
+        font-size:32px;
+    }
+}
+
+@media(max-width:576px){
+
+    .hero h1{
+        font-size:30px;
+    }
+
+    .hero p{
+        font-size:16px;
+    }
+
+    .menu-box img{
+        width:120px;
+        height:120px;
+    }
+
+    .subscribe-box input{
+        width:100%;
+        margin-bottom:15px;
+    }
+
+    .subscribe-box button{
+        width:100%;
+        margin-left:0;
+    }
+}
